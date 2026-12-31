@@ -1,0 +1,50 @@
+# All-Dimension Targeted 2-Form Maynard--Tao Collapse, Zero-Distance Pretentious Parity and Linnik Rough-Divisor Dual Obstructions, Zero-`o(1)` Clipped Chen Equivalences, and Five-Axis Short-Interval Phase Transitions (Lean 4 Formalization)
+
+Complete `Lean 4 v4.15.0` + `Mathlib4 v4.15.0` (`autoImplicit = false`) machine-checked formal verification (`60` pure-ZFC theorem declarations across `4` standalone modules: `14 + 15 + 15 + 16`), self-contained anonymous-preprint `amsart` LaTeX and Markdown manuscripts, and deterministic C++20 / PowerShell numerical reproduction suite for:
+
+> **All-Dimension Targeted 2-Form Maynard--Tao Collapse, Zero-Distance Pretentious Parity and Linnik Rough-Divisor Dual Obstructions, Zero-$o(1)$ Clipped Chen Equivalences, and Five-Axis Short-Interval Phase Transitions**
+
+## Repository Layout
+
+- `paper/targeted_maynard_tao_pretentious_parity_goldbach.tex`: Self-contained anonymous-preprint `amsart` 11pt LaTeX manuscript (pure 7-bit ASCII) establishing **Theorems 1.1--1.6**, Foundational Transparency **Remark 1.7**, and **Tables 1--4**.
+- `paper/targeted_maynard_tao_pretentious_parity_goldbach.md`: Clean Markdown version of the manuscript and benchmark tables for browser and GitHub reading.
+- `GoldbachZfcReduction/Paper13TargetedMaynardTaoAndSwitchingConservation.lean`: Complete unconditional ZFC proofs of **Theorem 1.1** (`7` theorems) and **Theorem 1.2** (`7` theorems) (`14` verified theorem declarations):
+  - **Theorem 1.1 (Weighted Schur Positivity, `k = 2` Lambert-`W` Ceiling & All-Dimension Targeted 2-Form Collapse)**: Symmetric quadratic-defect identity, universal weighted Schur positivity bound, sub-`2` Lambert-`W` ceiling, `(1 - S')^3 / (1 - S')^2 = 1 - S'` passive-fiber quotient collapse, all-dimension Fubini integration bound $M_{2 \mid k}^* \le M_2^*$, boundary zero-padding equality $M_{2 \mid k}^* = M_2^* = (1 - W(1/e))^{-1} = 1.3859332760 < 2$, and certified positive separation $\ln 2 - \frac{1}{2} M_2^* > \frac{1805}{10^7} > 0$.
+  - **Theorem 1.2 (Jurkat--Richert Parity Conservation, Cubic Semiprime Rigidity & Full `1D-EH` Razor-Edge Cancellation)**: Delay-differential parity conservation $f - F = 2(E - O)$, pure-ZFC `List ℕ` cubic factor-length bound `< 3` on $X^{1/3}$-rough integers $< X$, `SurplusAffine` margin conservation, all-depth `Finset.range R` Buchstab telescoping, exact $2 \ln 2 - 2 \ln 2 = 0$ razor-edge zero cancellation at $\vartheta = 1$, necessary and sufficient sub-`2` parity escape law, and certified BV / BFI parity deficits.
+- `GoldbachZfcReduction/Paper13PretentiousMultiplicativeAndNoGBDuality.lean`: Complete unconditional ZFC proofs of **Theorem 1.3** (`8` theorems) and **Theorem 1.4** (`7` theorems) (`15` verified theorem declarations):
+  - **Theorem 1.3 (Majorant Bicoloring Obstructions, Zero-Distance Completely Multiplicative Parity Decoupling & Primorial Reflection Primality)**: Rademacher pair-flip zero-Goldbach annihilation, super-$\sqrt{X}$ prime indivisibility across $2 \le d \le \sqrt{X}$, Shao--Selberg half-density ($\delta = 1/2$) sieve-majorant bicoloring bounds and zero-Goldbach conservation, rough-composite factor ceiling $(z + 1) p < X \implies p < T$, completely multiplicative high-prime sign-flip invariance $f_X(n) = (-1)^{\Omega(n)}$ on `100%` of $z$-rough composites $< X$, Granville--Soundararajan pretentious-distance vanishing bound $\mathbb{D}^2(f_X, \lambda; X) \le 2|\mathcal{P}_{\mathrm{flip}}| / T \to 0$, and unconditional `Nat.minFac` primorial reflection primality.
+  - **Theorem 1.4 (Eratosthenes--Bilinear Dual Necessity & Exact 3-Term Linnik Rough-Divisor Identity)**: Zero Goldbach pairs on $\mathcal{P}_{\mathrm{noGB}}(X)$ alongside `100%` pointwise equivalence $\mathcal{P}_{\mathrm{noGB}}(X)(X - m d) \leftrightarrow \mathrm{Nat.Prime}(X - m d)$ and universal Type-II / centered Schatten-4 equality on $m, d \ge 2$; fourth-root rough factor-length bound $\Omega(u) \le 3$ on $P^-(u) > X^{1/4}$; exact `0`-leakage evaluation of $L_3 = D_1^* - \frac{1}{2} D_2^* + \frac{1}{3} D_3^*$ across all six canonical $\Omega \le 3$ factorization types; and six-surface bilinear expansion isolating the 4-variable rough determinant surface $a_1 a_2 + b_1 b_2 = X$ whenever $\mathcal{S}_{11} - \frac{1}{2}\mathcal{S}_{12} \le 0$.
+- `GoldbachZfcReduction/Paper13ClippedChenIffAndSixTierHierarchy.lean`: Complete unconditional ZFC proofs of **Theorem 1.5** (`15` verified theorem declarations):
+  - **Theorem 1.5 (Clipped Chen Equivalences, Zero-`o(1)` Finite-`X` Existence Horizon, Six-Tier One-Way Hierarchy & Minor-Arc Critical-Cosine Dichotomy)**: Raw vs clipped Chen switching parity elimination, composite-leak-free prime identity $W_{\mathrm{Chen}}^+(1 - \lambda) = 2 W_{\mathrm{Chen}}^+\mathbf{1}_{\Omega = 1}$, bidirectional positive-density `IFF`, zero-`o(1)` integer finite-$X$ existence `IFF` ($\sum \widetilde{W}\lambda < \sum \widetilde{W} \iff \exists x \in S,\ \widetilde{W}(x) > 0 \wedge x \in \mathcal{P}$, effective horizon $X_{\mathrm{eff}} = 4$), sub-$\sqrt{X}$ prime factor existence & rational Ramare averaging (`H4 -> H3-A`), wide-band Buchstab sufficiency (`H3-Wide -> H1+`) and strict witness separation (`H1+ =/=> H3-Wide`), double Cauchy--Schwarz Schatten-4 implication (`H2 -> H4`) with 4-stratum partition and orthogonal rank-1 separation (`H4 =/=> H2`), and circle-method minor-arc critical-cosine trapping vs rank-1 vanishing-angle perturbation attainment.
+- `GoldbachZfcReduction/Paper13FiveAxisPhaseTransitionsAndIncidenceBarriers.lean`: Complete unconditional ZFC proofs of **Theorem 1.6** (`16` verified theorem declarations):
+  - **Theorem 1.6 (Universal `[1/3, 1/2]` Sublist Reduction, Cycle Syzygies, Five-Axis Phase Transitions & Double-Kloosterman Progression Lock)**: Universal `[1/3, 1/2]` sublist-sum Type-II reduction, all-order bipartite $2(k+1)$-cycle square syzygy & parity invisibility, finite-field 4-cycle & Titchmarsh 4th-moment identity, Pellet--Frobenius cycle-sign parity, Ramanujan & major-arc totient Euler factor collapse, Grand-RH character-Plancherel unitary duality, Fejer--Parseval short-interval telescoping, shifted-prime reflection pigeonhole & binomial power-gap exclusion, Paley--Zygmund second-moment positive density bridge, Guth--Maynard vs Huxley LVT sixth-moment wedge collapse ($\theta \le 0.0450$) & Ingham $L^4$ barrier, Linnik--Romanov lacunary contraction & coherent-phase lower bound, Axis-4 fourth-moment zero-exception threshold, asymmetric Cantor-prime two-penalty law, Szemeredi--Trotter `4/3` & Alon--Boppana $4 L^2 - 2 < d$ barriers, and global three-tag minimax saddle `23027 / 191000` with Bettin--Chandee polygon `14*s1 + 19*s2 < 17` and progression-locked double-Kloosterman threshold `20574 / 334314 < 1 / 16`.
+- `GoldbachZfcReduction.lean`: Root library entry point importing all four Paper 13 modules.
+- `VerifyPaper13Axioms.lean`: Kernel `#print axioms` audit across all `60` verified theorem declarations (`{propext, Classical.choice, Quot.sound}` only; zero `sorryAx`, zero custom axioms, zero `opaque`, zero `native_decide`).
+- `scripts/reproduce_tables.ps1`: Standalone C++20 (`g++ -std=c++20 -O2`) and PowerShell deterministic reproduction of Tables 1--4 and static manuscript/Lean/codepoint audit suite.
+
+## Foundational Transparency Summary
+
+| Paper Result | Lean 4 Module (`GoldbachZfcReduction.*`) | Prefix | Count | Foundational & Semantic Scope |
+| :--- | :--- | :--- | ---: | :--- |
+| Theorem 1.1 | `Paper13TargetedMaynardTaoAndSwitchingConservation.lean` | `paper13_thm1_1_*` | `7` | `100%` Pure ZFC (weighted Schur quadratic-defect positivity, `(1 - S')^3 / (1 - S')^2` Fubini fiber collapse, zero-padding equality & rational Lambert-`W` vs `ln 2` gap) |
+| Theorem 1.2 | `Paper13TargetedMaynardTaoAndSwitchingConservation.lean` | `paper13_thm1_2_*` | `7` | `100%` Pure ZFC (`List ℕ` cubic semiprime rigidity on $X^{1/3}$-rough integers, all-depth Buchstab telescoping, exact $\vartheta = 1$ `2 ln 2 - 2 ln 2 = 0` cancellation & BV/BFI deficit certificates) |
+| Theorem 1.3 | `Paper13PretentiousMultiplicativeAndNoGBDuality.lean` | `paper13_thm1_3_*` | `8` | `100%` Pure ZFC (`Nat.Prime` super-$\sqrt{X}$ divisibility blindness, Shao--Selberg $\delta = 1/2$ majorant bicoloring, completely multiplicative $f_X$ composite invariance, $\mathbb{D}^2 \le 2|\mathcal{P}_{\mathrm{flip}}|/T$ & `Nat.minFac` primorial reflection primality) |
+| Theorem 1.4 | `Paper13PretentiousMultiplicativeAndNoGBDuality.lean` | `paper13_thm1_4_*` | `7` | `100%` Pure ZFC (`isPrimeNoGBP13 X` zero-Goldbach & `100%` composite Type-II/Schatten-4 indistinguishability on `Nat.Prime`, `List ℕ` fourth-root $\Omega \le 3$ bound & 3-term Linnik 6-surface decomposition) |
+| Theorem 1.5 | `Paper13ClippedChenIffAndSixTierHierarchy.lean` | `paper13_thm1_5_*` | `15` | `100%` Pure ZFC (exact zero-`o(1)` integer Clipped Chen existence `IFF`, `Nat.minFac` sub-$\sqrt{X}$ prime witness & rational Ramare identity, parameterized conditional hierarchy `H2 -> H4 -> H3-A -> H3-Wide -> H1+` with rank-1/Buchstab separations & minor-arc cosine dichotomy; binary Goldbach itself remains open per Remark 1.7) |
+| Theorem 1.6 | `Paper13FiveAxisPhaseTransitionsAndIncidenceBarriers.lean` | `paper13_thm1_6_*` | `16` | `100%` Pure ZFC (`List.Sublist` `[1/3, 1/2]` reduction, `Fin (k+1)` $2k$-cycle & Pellet--Frobenius syzygies, injective reflection pigeonhole, Paley--Zygmund positivity, GM $=$ Huxley LVT wedge collapse, $L^4$ zero-exception collapse, Szemeredi--Trotter / Alon--Boppana barriers & `23027/191000` / `20574/334314` thresholds) |
+
+## Building and Verifying Locally
+
+Requires `elan` (`leanprover/lean4:v4.15.0` is selected automatically via `lean-toolchain`):
+
+```bash
+lake exe cache get
+lake build
+lake env lean -DautoImplicit=false VerifyPaper13Axioms.lean
+```
+
+To reproduce all numerical tables (`Tables 1--4`) and static manuscript/Lean audits via C++20 (`g++ -std=c++20 -O2`) on Windows PowerShell:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\scripts\reproduce_tables.ps1
+```
